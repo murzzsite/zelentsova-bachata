@@ -35,7 +35,7 @@ const BOT_LINK = 'https://t.me/Elena_Bachata_Salsa_Kizomba_bot';
   const pic = $('.hero__pic img');
   if (pic && !reduce) {
     let ticking = false;
-    const upd = () => { const y = Math.min(scrollY, 700); pic.style.transform = 'translate3d(0,' + (y * .06).toFixed(1) + 'px,0) scale(1.06)'; ticking = false; };
+    const upd = () => { const y = Math.min(scrollY, 700); pic.style.transform = 'translate3d(0,' + (y * .04).toFixed(1) + 'px,0) scale(1.08)'; ticking = false; };
     addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
     upd();
   }
