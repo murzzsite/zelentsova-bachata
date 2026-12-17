@@ -103,7 +103,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .tbl thead th { background: var(--amber); font-weight: 700; font-size: 16px; }
 .tbl tbody th { font-weight: 500; }
 .tbl td { font: 400 clamp(1.3rem, 2vw, 1.7rem)/1.1 var(--f-display); white-space: nowrap; }
-.tbl td.no { font: 400 16px/1.4 var(--f-text); color: #6B7A72; }
+.tbl .tbl__grp td { text-align: left; }
 .tbl tr:last-child th, .tbl tr:last-child td { border-bottom: 0; }
 .prices__note { margin-top: 18px; color: var(--ink-soft); font-size: 16px; max-width: 36em; }
 
@@ -153,14 +153,15 @@ details[open] { background: var(--mint); }
 details p { padding: 0 24px 22px; max-width: 40em; }
 
 /* reviews */
-.reviews { padding-top: var(--gap-sec); }
-.reviews__in { background: var(--mint); max-width: calc(var(--max) + var(--gutter) * 2); padding-block: clamp(40px, 6vw, 88px); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 5vw, 80px); align-items: center; border-radius: 4px; }
+.reviews { background: var(--mint); padding: var(--gap-sec) 0; margin-top: var(--gap-sec); }
+.reviews__in { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 5vw, 80px); align-items: center; }
 .reviews h2 { font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.08; }
 .reviews__body { display: grid; gap: 24px; justify-items: start; }
 .reviews__body p { max-width: 30em; font-size: 20px; }
 
 /* form */
 .form { padding-bottom: var(--gap-sec); }
+.reviews + .form { padding-top: var(--gap-sec); }
 .form__in { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 5vw, 80px); align-items: start; }
 .form h2 { font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.08; margin-bottom: 18px; }
 .contacts { margin-top: 28px; display: grid; gap: 8px; }
@@ -179,7 +180,7 @@ details p { padding: 0 24px 22px; max-width: 40em; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 
 /* footer */
-.foot { background: var(--mint); padding: clamp(40px, 6vw, 80px) 0 28px; }
+.foot { background: var(--sky); padding: clamp(40px, 6vw, 80px) 0 28px; }
 .foot__name { font: 400 clamp(2.6rem, 11vw, 9.5rem)/1 var(--f-display); letter-spacing: -.02em; overflow-wrap: break-word; }
 .foot__row { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; font-size: 15px; color: var(--ink-soft); }
 .foot__row a { color: var(--ink); }
@@ -202,8 +203,6 @@ details p { padding: 0 24px 22px; max-width: 40em; }
   .st-row { grid-template-columns: minmax(0, 1fr); }
   .st--bachata, .st--kizomba { margin-top: 0; }
   .reqs__head { position: static; }
-  .reviews__in { padding-inline: var(--gutter); }
-  .reviews .wrap { padding-inline: var(--gutter); }
 }
 @media (max-width: 560px) {
   body { font-size: 17px; }
