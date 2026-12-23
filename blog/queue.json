@@ -1,0 +1,24 @@
+{
+  "site": "https://murzzsite.github.io/zelentsova-bachata",
+  "updated": "2026-12-23",
+  "awaiting": [
+    {
+      "slug": "individualno-ili-v-gruppe",
+      "path": "articles/individualno-ili-v-gruppe.md",
+      "title": "Индивидуально, в паре или в группе: как выбрать занятия танцами",
+      "description": "Практический выбор формата для начинающих и тех, кто хочет развивать конкретный навык.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/zelentsova-bachata/blog/preview/13c3088254eb/individualno-ili-v-gruppe/"
+    },
+    {
+      "slug": "kak-nachat-tancevat-s-nulya",
+      "path": "articles/kak-nachat-tancevat-s-nulya.md",
+      "title": "Как начать танцевать сальсу, бачату или кизомбу с нуля",
+      "description": "Как выбрать танец, подготовиться к занятию и заниматься в своём темпе.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/zelentsova-bachata/blog/preview/a689139b4b52/kak-nachat-tancevat-s-nulya/"
+    }
+  ],
+  "scheduled": [],
+  "published": []
+}

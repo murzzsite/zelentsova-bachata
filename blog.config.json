@@ -1,0 +1,40 @@
+{
+  "siteName": "Лена Зеленцова",
+  "siteUrl": "https://murzzsite.github.io/zelentsova-bachata",
+  "lang": "ru",
+  "repo": "murzzsite/zelentsova-bachata",
+  "ref": "",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Полезные статьи от Лена Зеленцова",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Лена Зеленцова",
+    "jobTitle": "Тренер по социальным танцам",
+    "type": "Person"
+  },
+  "ctaTitle": "Остались вопросы?",
+  "ctaText": "Оставьте заявку — разберём вашу ситуацию и подскажем следующий шаг.",
+  "ctaButton": "Оставить заявку",
+  "ctaUrl": "/#zapis",
+  "disclaimer": "",
+  "telegramNotify": false,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/privacy.html",
+    "/voprosy.html"
+  ],
+  "indexNowKey": "5491e9778631848fe37752030c6bf373",
+  "previewSecret": "ca9e94e3b36f0acb",
+  "theme": {
+    "accent": "#1b6b4a",
+    "ink": "#14211b",
+    "bg": "#f5f6f1",
+    "surface": "#ffffff",
+    "text": "#14211b",
+    "soft": "#52606b",
+    "line": "#d9e1e8"
+  }
+}
