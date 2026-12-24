@@ -5,7 +5,8 @@ slug: "kak-nachat-tancevat-s-nulya"
 h1: "Как начать танцевать сальсу, бачату или кизомбу с нуля"
 category: "Первые шаги"
 keywords: ["Как начать танцевать сальсу, бачату или кизомбу с нуля"]
-status: draft
+status: published
+date: 2026-12-24
 image: "img/pair-sunset.jpg"
 image_alt: "Пара танцует на крыше на закате"
 ---

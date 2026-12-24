@@ -5,7 +5,8 @@ slug: "individualno-ili-v-gruppe"
 h1: "Индивидуально, в паре или в группе: как выбрать занятия танцами"
 category: "Первые шаги"
 keywords: ["Индивидуально, в паре или в группе: как выбрать занятия танцами"]
-status: draft
+status: published
+date: 2026-12-24
 image: "img/pair-sunset.jpg"
 image_alt: "Пара танцует на крыше на закате"
 faq:
