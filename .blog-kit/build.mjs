@@ -140,6 +140,9 @@ loadChrome();
 const theme = CFG.theme || {};
 
 function page({ title, description, canonical, robots, ogImage, ogType = 'website', body, jsonld = [], bodyClass = '' }) {
+  if (!ogImage && !(robots || "").includes("noindex") && canonical?.startsWith(SITE + "/blog/")) {
+    ogImage = SITE + "/img/pair-sunset.jpg";
+  }
   return `<!DOCTYPE html>
 <html lang="${CFG.lang || 'ru'}">
 <head>
@@ -154,7 +157,16 @@ function page({ title, description, canonical, robots, ogImage, ogType = 'websit
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${canonical}">
 <meta property="og:locale" content="ru_RU">
-${ogImage ? `<meta property="og:image" content="${ogImage}">` : ''}
+${ogImage ? `<meta property="og:image" content="${ogImage}">` : ''}${ogImage === SITE + "/img/pair-sunset.jpg" ? `
+<meta property="og:image:width" content="482">
+<meta property="og:image:height" content="800">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Пара танцует на закате">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="${esc(ogImage)}">
+<meta name="twitter:image:alt" content="Пара танцует на закате">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(description)}">` : ""}
 <link rel="alternate" type="application/rss+xml" title="${esc(CFG.siteName)} — блог" href="${SITE}/feed.xml">
 ${themeColor}
 ${headLinks}
